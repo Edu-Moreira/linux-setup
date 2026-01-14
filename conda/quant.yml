@@ -1,0 +1,5 @@
+name: quant
+channels:
+dependencies:
+
+prefix: "/home/eduardo/.micromamba/envs/quant"
